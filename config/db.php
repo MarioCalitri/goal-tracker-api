@@ -21,3 +21,9 @@ try {
     echo json_encode(['error' => 'Database connection failed.']);
     exit;
 }
+
+function getPDO(): PDO
+{
+    global $pdo;
+    return $pdo;
+}
